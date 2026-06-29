@@ -1,6 +1,6 @@
 ---
 name: android-bug-finder
-description: Android bug diagnosis, crash analysis, build failure triage, dependency and Gradle conflict review, Room database and migration checks, R8/ProGuard release-only bug investigation, dependency injection failure analysis, deprecated API cleanup, memory leak risk review, gesture/navigation conflict detection, coroutine/state/action race analysis, permissions/background work/notification bug review, ANR and performance risk triage, and end-to-end Android workflow verification. Use when Codex is asked to find, explain, prioritize, or fix Android app bugs in Kotlin, Java, Jetpack Compose, XML Views, Gradle, Room, Hilt, Koin, Dagger, Retrofit, WorkManager, navigation, lifecycle, release builds, permissions, notifications, background work, startup, ANR, or feature flows.
+description: Android bug diagnosis, crash analysis, build failure triage, dependency and Gradle conflict review, Room database and migration checks, R8/ProGuard release-only bug investigation, dependency injection failure analysis, deprecated API cleanup, memory leak risk review, gesture/navigation conflict detection, coroutine/state/action race analysis, permissions/background work/notification bug review, ANR and performance risk triage, AI/vibe-coding regression review, and end-to-end Android workflow verification. Use when Codex is asked to find, explain, prioritize, or fix Android app bugs in Kotlin, Java, Jetpack Compose, XML Views, Gradle, Room, Hilt, Koin, Dagger, Retrofit, WorkManager, navigation, lifecycle, release builds, permissions, notifications, background work, startup, ANR, AI-generated code, vibe-coded apps, or feature flows.
 ---
 
 # Android Bug Finder
@@ -51,6 +51,7 @@ Read `instructions.md` first. Then load only the references relevant to the fail
 - Retrofit, OkHttp, JSON, offline, retry, timeout, auth, serialization bugs: read `references/network-serialization.md`.
 - Runtime permission, notification permission/channel, foreground service, WorkManager, AlarmManager, background execution, app standby, exact alarm, boot receiver, or process restart bugs: read `references/permissions-background.md` and `rules/platform.yaml`.
 - ANR, slow startup, main-thread I/O, jank, recomposition churn, bitmap/image memory, list performance, StrictMode, or baseline profile issues: read `references/performance-anr.md` and `rules/performance.yaml`.
+- AI-generated or vibe-coded Android bugs, repeated failed fixes, hallucinated APIs/dependencies, broad rewrites, context drift, and "it says fixed but still broken" loops: read `references/community-vibe-bugs.md` and `rules/ai_assisted.yaml`.
 - End-to-end feature flow checking or "walk through this app feature": read `references/workflow-functional-check.md` and use `assets/workflow-check-template.md`.
 - Test/debug command selection, logcat, stacktrace triage, CI failures: read `references/testing-debugging.md`.
 

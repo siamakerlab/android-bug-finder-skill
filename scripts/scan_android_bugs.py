@@ -37,6 +37,7 @@ PATTERNS = {
     "navigation_gesture": re.compile(r"(NavHost|NavController|navigate\s*\(|popBackStack|BackHandler|ModalBottomSheet|HorizontalPager|VerticalPager|Drawer|nestedScroll|pointerInput|detectDragGestures)"),
     "permissions_background": re.compile(r"\b(Manifest\.permission|requestPermission|RequestPermission|ActivityResultContracts|POST_NOTIFICATIONS|NotificationChannel|NotificationManager|PendingIntent|ForegroundService|startForeground|WorkManager|Worker|CoroutineWorker|AlarmManager|SCHEDULE_EXACT_ALARM|BOOT_COMPLETED)\b"),
     "performance_anr": re.compile(r"\b(StrictMode|Dispatchers\.Main|runBlocking|Thread\.sleep|BitmapFactory|decodeStream|LazyColumn|LazyRow|items\(|key\s*=|derivedStateOf|remember|BaselineProfile|Macrobenchmark|Trace\.beginSection)\b"),
+    "ai_vibe_risk": re.compile(r"\b(Modern[A-Z][A-Za-z0-9_]*|New[A-Z][A-Za-z0-9_]*|V2[A-Z][A-Za-z0-9_]*|fallbackToDestructiveMigration|enableR8\.fullMode\s*=\s*false|minifyEnabled\s*=\s*false|TODO|FIXME|temporary|workaround|hack|!!|GlobalScope)\b", re.IGNORECASE),
 }
 
 BUILD_NAMES = {
@@ -164,6 +165,8 @@ def main() -> int:
         print("  - references/permissions-background.md")
     if hits["performance_anr"]:
         print("  - references/performance-anr.md")
+    if hits["ai_vibe_risk"]:
+        print("  - references/community-vibe-bugs.md")
     if build_files:
         print("  - references/build-and-dependency.md")
 

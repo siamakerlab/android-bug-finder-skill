@@ -1,0 +1,21 @@
+rules:
+  - id: verify-ai-fix-against-original-failure
+    category: ai-assisted
+    severity: must
+    rule: Verify AI-generated fixes against the original failing command, stacktrace, or workflow, not only against a generic build.
+  - id: no-blind-dependency-addition
+    category: ai-assisted
+    severity: must
+    rule: Do not add a new library to fix a bug until project-local APIs and existing dependencies have been checked.
+  - id: detect-parallel-rewrite-drift
+    category: ai-assisted
+    severity: should
+    rule: Search for duplicate modern/new implementations and confirm the edited code is on the runtime path.
+  - id: no-global-workaround-as-final-fix
+    category: ai-assisted
+    severity: never
+    rule: Do not treat broad workarounds such as disabling R8, destructive Room migration, or global dependency upgrades as final fixes without explicit risk acceptance.
+  - id: stop-after-two-failed-patches
+    category: ai-assisted
+    severity: should
+    rule: After two failed patch attempts on the same bug, stop editing and rebuild the evidence/workflow trace.

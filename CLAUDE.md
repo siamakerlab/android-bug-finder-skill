@@ -44,5 +44,6 @@ For bug fixes, return:
 - `references/network-serialization.md`: Retrofit, OkHttp, JSON, timeout, retry, auth, offline.
 - `references/permissions-background.md`: permissions, notifications, foreground services, WorkManager, alarms, background limits.
 - `references/performance-anr.md`: ANR, startup, main-thread I/O, jank, recomposition, image/list performance.
+- `references/community-vibe-bugs.md`: community-observed AI/vibe-coding bug loops, hallucinated dependencies, broad rewrites, stale APIs, and unverified fixes.
 - `references/workflow-functional-check.md`: end-to-end feature flow checks.
 - `references/testing-debugging.md`: command choice, stacktrace/logcat triage, verification scope.

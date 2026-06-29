@@ -46,6 +46,11 @@
       "references/performance-anr.md",
       "rules/performance.yaml"
     ],
+    "ai_vibe_coding": [
+      "references/community-vibe-bugs.md",
+      "rules/ai_assisted.yaml",
+      "references/workflow-functional-check.md"
+    ],
     "workflow_check": [
       "references/workflow-functional-check.md",
       "assets/workflow-check-template.md"
