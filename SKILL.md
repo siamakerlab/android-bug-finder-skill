@@ -54,6 +54,7 @@ Read `instructions.md` first. Then load only the references relevant to the fail
 - AI-generated or vibe-coded Android bugs, repeated failed fixes, hallucinated APIs/dependencies, broad rewrites, context drift, and "it says fixed but still broken" loops: read `references/community-vibe-bugs.md` and `rules/ai_assisted.yaml`.
 - End-to-end feature flow checking or "walk through this app feature": read `references/workflow-functional-check.md` and use `assets/workflow-check-template.md`.
 - Test/debug command selection, logcat, stacktrace triage, CI failures: read `references/testing-debugging.md`.
+- Server, Claude, Codex, or prompt-injection loading strategy: read `references/server-injection.md` and `assets/injection-manifest.json`.
 
 ## Assets And Scripts
 
@@ -61,6 +62,7 @@ Read `instructions.md` first. Then load only the references relevant to the fail
 - `assets/bug-audit-template.md`: use for structured bug reports.
 - `assets/workflow-check-template.md`: use when checking a feature from user action through final state.
 - `assets/fix-plan-template.md`: use for multi-file or risky fixes.
+- `assets/injection-manifest.json`: use as a server-side conditional loading map.
 
 ## Output Expectations
 

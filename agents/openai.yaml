@@ -1,4 +1,4 @@
 interface:
   display_name: "Android Bug Finder"
-  short_description: "Find and fix Android build, runtime, workflow, and release bugs."
-  default_prompt: "Find Android app bugs, trace the failing workflow, and propose or implement safe fixes."
+  short_description: "Find Android build, runtime, release, workflow, and AI-coded bugs."
+  default_prompt: "Find Android app bugs, trace the failing workflow, identify root causes, and propose or implement safe fixes."

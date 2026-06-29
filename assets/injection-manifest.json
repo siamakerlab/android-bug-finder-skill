@@ -60,6 +60,10 @@
     ],
     "fix_plan": [
       "assets/fix-plan-template.md"
+    ],
+    "server_injection": [
+      "references/server-injection.md",
+      "assets/injection-manifest.json"
     ]
   }
 }
