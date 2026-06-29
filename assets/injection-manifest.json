@@ -1,0 +1,60 @@
+{
+  "name": "android-bug-finder",
+  "always": [
+    "instructions.md"
+  ],
+  "conditional": {
+    "build_dependency": [
+      "references/build-and-dependency.md",
+      "rules/build.yaml"
+    ],
+    "room": [
+      "references/room-database.md",
+      "rules/room.yaml"
+    ],
+    "r8_release": [
+      "references/r8-proguard.md",
+      "rules/r8.yaml"
+    ],
+    "dependency_injection": [
+      "references/di-lifecycle.md",
+      "rules/di.yaml"
+    ],
+    "state_race": [
+      "references/coroutines-state-race.md",
+      "rules/state.yaml"
+    ],
+    "crash": [
+      "references/crash-risk-patterns.md",
+      "references/testing-debugging.md"
+    ],
+    "memory_leak": [
+      "references/memory-leaks.md",
+      "rules/lifecycle.yaml"
+    ],
+    "navigation_gesture": [
+      "references/navigation-gesture.md"
+    ],
+    "network_serialization": [
+      "references/network-serialization.md"
+    ],
+    "permissions_background": [
+      "references/permissions-background.md",
+      "rules/platform.yaml"
+    ],
+    "performance_anr": [
+      "references/performance-anr.md",
+      "rules/performance.yaml"
+    ],
+    "workflow_check": [
+      "references/workflow-functional-check.md",
+      "assets/workflow-check-template.md"
+    ],
+    "bug_audit": [
+      "assets/bug-audit-template.md"
+    ],
+    "fix_plan": [
+      "assets/fix-plan-template.md"
+    ]
+  }
+}

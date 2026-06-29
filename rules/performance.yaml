@@ -1,0 +1,17 @@
+rules:
+  - id: no-main-thread-blocking
+    category: performance
+    severity: must
+    rule: Disk, network, database, bitmap decode, JSON parsing, and crypto work must not block the main thread.
+  - id: stable-lazy-list-keys
+    category: performance
+    severity: should
+    rule: Lazy lists with mutating, inserted, removed, or reordered items should use stable keys.
+  - id: avoid-heavy-startup
+    category: performance
+    severity: should
+    rule: Non-critical SDK initialization and heavy work should not block the first usable screen.
+  - id: no-broad-recomposition-state
+    category: performance
+    severity: should
+    rule: Avoid broad state reads that recompose large UI subtrees for small changes.

@@ -1,6 +1,6 @@
 ---
 name: android-bug-finder
-description: Android bug diagnosis, crash analysis, build failure triage, dependency and Gradle conflict review, Room database and migration checks, R8/ProGuard release-only bug investigation, dependency injection failure analysis, deprecated API cleanup, memory leak risk review, gesture/navigation conflict detection, coroutine/state/action race analysis, and end-to-end Android workflow verification. Use when Codex is asked to find, explain, prioritize, or fix Android app bugs in Kotlin, Java, Jetpack Compose, XML Views, Gradle, Room, Hilt, Koin, Dagger, Retrofit, WorkManager, navigation, lifecycle, release builds, or feature flows.
+description: Android bug diagnosis, crash analysis, build failure triage, dependency and Gradle conflict review, Room database and migration checks, R8/ProGuard release-only bug investigation, dependency injection failure analysis, deprecated API cleanup, memory leak risk review, gesture/navigation conflict detection, coroutine/state/action race analysis, permissions/background work/notification bug review, ANR and performance risk triage, and end-to-end Android workflow verification. Use when Codex is asked to find, explain, prioritize, or fix Android app bugs in Kotlin, Java, Jetpack Compose, XML Views, Gradle, Room, Hilt, Koin, Dagger, Retrofit, WorkManager, navigation, lifecycle, release builds, permissions, notifications, background work, startup, ANR, or feature flows.
 ---
 
 # Android Bug Finder
@@ -14,7 +14,7 @@ Read `instructions.md` first. Then load only the references relevant to the fail
 ## Diagnosis Workflow
 
 1. Classify the bug.
-   - Build failure, dependency conflict, runtime crash, release-only crash, data corruption, UI workflow failure, race condition, memory leak, gesture/navigation conflict, performance/jank, or deprecated API migration.
+   - Build failure, dependency conflict, runtime crash, release-only crash, data corruption, UI workflow failure, race condition, memory leak, gesture/navigation conflict, permissions/background/notification failure, ANR/performance/jank, or deprecated API migration.
    - Identify variant: debug/release, minified/non-minified, flavor, emulator/device, OS/API level, orientation, locale, network state, and authentication state.
 
 2. Collect evidence before editing.
@@ -49,6 +49,8 @@ Read `instructions.md` first. Then load only the references relevant to the fail
 - Memory leaks, Context leaks, listeners, WebView, AdView, MapView, coroutine scope leaks: read `references/memory-leaks.md` and `rules/lifecycle.yaml`.
 - Gesture conflict, back handling, predictive back, nested scroll, pager, drawer, bottom sheet, navigation bugs: read `references/navigation-gesture.md`.
 - Retrofit, OkHttp, JSON, offline, retry, timeout, auth, serialization bugs: read `references/network-serialization.md`.
+- Runtime permission, notification permission/channel, foreground service, WorkManager, AlarmManager, background execution, app standby, exact alarm, boot receiver, or process restart bugs: read `references/permissions-background.md` and `rules/platform.yaml`.
+- ANR, slow startup, main-thread I/O, jank, recomposition churn, bitmap/image memory, list performance, StrictMode, or baseline profile issues: read `references/performance-anr.md` and `rules/performance.yaml`.
 - End-to-end feature flow checking or "walk through this app feature": read `references/workflow-functional-check.md` and use `assets/workflow-check-template.md`.
 - Test/debug command selection, logcat, stacktrace triage, CI failures: read `references/testing-debugging.md`.
 

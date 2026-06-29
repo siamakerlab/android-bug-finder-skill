@@ -1,0 +1,21 @@
+rules:
+  - id: permission-complete-workflow
+    category: platform
+    severity: must
+    rule: Permission fixes must cover manifest declaration, runtime request, denial handling, and settings recovery when applicable.
+  - id: notification-channel-before-post
+    category: platform
+    severity: must
+    rule: Create notification channels before posting notifications on supported Android versions.
+  - id: pending-intent-mutability
+    category: platform
+    severity: must
+    rule: PendingIntent mutability must be explicit and match the receiver/action semantics.
+  - id: unique-work-for-idempotent-jobs
+    category: platform
+    severity: should
+    rule: Use unique WorkManager work names when duplicate background work would corrupt state or waste resources.
+  - id: no-exact-workmanager-assumption
+    category: platform
+    severity: never
+    rule: Do not rely on WorkManager for exact timing.

@@ -30,11 +30,13 @@ PATTERNS = {
     "room": re.compile(r"\b(RoomDatabase|@Database|@Entity|@Dao|Migration|fallbackToDestructiveMigration|@Query)\b"),
     "r8_proguard": re.compile(r"\b(minifyEnabled|proguardFiles|consumerProguardFiles|-keep|@Keep|Class\.forName|java\.lang\.reflect|Gson|Moshi|kotlinx\.serialization)\b"),
     "di": re.compile(r"\b(HiltAndroidApp|@AndroidEntryPoint|@HiltViewModel|@Inject|@Provides|@Binds|@Module|Koin|koin|Dagger)\b"),
-    "state_race": re.compile(r"\b(GlobalScope|CoroutineScope\(|launch\(|async\(|MutableStateFlow|MutableSharedFlow|Channel|LaunchedEffect|DisposableEffect|collectAsState|repeatOnLifecycle|BackHandler)\b"),
+    "state_race": re.compile(r"(GlobalScope|CoroutineScope\s*\(|launch\s*\(|async\s*\(|MutableStateFlow|MutableSharedFlow|Channel|LaunchedEffect|DisposableEffect|collectAsState|repeatOnLifecycle|BackHandler)"),
     "memory_lifecycle": re.compile(r"\b(WebView|MapView|AdView|BroadcastReceiver|registerReceiver|addListener|observeForever|SensorManager|LocationCallback|MediaPlayer|Camera|rememberCoroutineScope|DisposableEffect)\b"),
     "network": re.compile(r"\b(Retrofit|OkHttpClient|Interceptor|Authenticator|@GET|@POST|Response<|HttpException|SocketTimeoutException|UnknownHostException|JsonDataException|SerializationException)\b"),
     "deprecated_or_suppressed": re.compile(r"\b(@Deprecated|DEPRECATION|@Suppress\\(\"DEPRECATION\"\\)|TODO|FIXME|!!|lateinit var)\b"),
-    "navigation_gesture": re.compile(r"\b(NavHost|NavController|navigate\(|popBackStack|BackHandler|ModalBottomSheet|HorizontalPager|VerticalPager|Drawer|nestedScroll|pointerInput|detectDragGestures)\b"),
+    "navigation_gesture": re.compile(r"(NavHost|NavController|navigate\s*\(|popBackStack|BackHandler|ModalBottomSheet|HorizontalPager|VerticalPager|Drawer|nestedScroll|pointerInput|detectDragGestures)"),
+    "permissions_background": re.compile(r"\b(Manifest\.permission|requestPermission|RequestPermission|ActivityResultContracts|POST_NOTIFICATIONS|NotificationChannel|NotificationManager|PendingIntent|ForegroundService|startForeground|WorkManager|Worker|CoroutineWorker|AlarmManager|SCHEDULE_EXACT_ALARM|BOOT_COMPLETED)\b"),
+    "performance_anr": re.compile(r"\b(StrictMode|Dispatchers\.Main|runBlocking|Thread\.sleep|BitmapFactory|decodeStream|LazyColumn|LazyRow|items\(|key\s*=|derivedStateOf|remember|BaselineProfile|Macrobenchmark|Trace\.beginSection)\b"),
 }
 
 BUILD_NAMES = {
@@ -158,6 +160,10 @@ def main() -> int:
         print("  - references/navigation-gesture.md")
     if hits["network"]:
         print("  - references/network-serialization.md")
+    if hits["permissions_background"]:
+        print("  - references/permissions-background.md")
+    if hits["performance_anr"]:
+        print("  - references/performance-anr.md")
     if build_files:
         print("  - references/build-and-dependency.md")
 
