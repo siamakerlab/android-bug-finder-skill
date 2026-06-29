@@ -1,0 +1,13 @@
+rules:
+  - id: inspect-build-before-upgrade
+    category: build
+    severity: must
+    rule: Inspect Gradle, plugin, Kotlin, KSP/KAPT, and version catalog configuration before changing dependency versions.
+  - id: smallest-compatible-version-change
+    category: build
+    severity: should
+    rule: Change the smallest compatible version set instead of upgrading unrelated libraries.
+  - id: generated-code-plugin-alignment
+    category: build
+    severity: must
+    rule: Verify annotation/generator plugins are applied to the module that owns generated types.

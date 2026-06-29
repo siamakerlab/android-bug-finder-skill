@@ -1,0 +1,13 @@
+rules:
+  - id: di-scope-direction
+    category: dependency-injection
+    severity: must
+    rule: Shorter-lived scoped objects must not be injected into longer-lived scoped objects.
+  - id: app-context-for-singletons
+    category: dependency-injection
+    severity: must
+    rule: Singletons that need Context must use application context, not Activity or Fragment context.
+  - id: missing-binding-first-cause
+    category: dependency-injection
+    severity: should
+    rule: Fix the first missing binding or duplicate binding cause, not only the final generated aggregation error.

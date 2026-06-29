@@ -1,0 +1,13 @@
+rules:
+  - id: cleanup-registered-callbacks
+    category: lifecycle
+    severity: must
+    rule: Every listener, callback, receiver, sensor, or observer registration must have matching cleanup.
+  - id: destroy-view-owned-resources
+    category: lifecycle
+    severity: must
+    rule: View-owned resources must be cleared or destroyed at the matching view lifecycle boundary.
+  - id: no-globalscope-for-ui-work
+    category: lifecycle
+    severity: never
+    rule: Do not use GlobalScope for UI or screen-owned work.

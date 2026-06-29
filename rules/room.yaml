@@ -1,0 +1,13 @@
+rules:
+  - id: no-destructive-migration-by-default
+    category: room
+    severity: never
+    rule: Do not use destructive migration as a default fix for Room migration failures.
+  - id: migration-path-required
+    category: room
+    severity: must
+    rule: Every production database version bump must have a safe migration path or explicit product acceptance of data loss.
+  - id: relation-query-transaction
+    category: room
+    severity: should
+    rule: Use @Transaction for multi-query relation reads.

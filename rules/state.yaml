@@ -1,0 +1,13 @@
+rules:
+  - id: guard-repeat-actions
+    category: state
+    severity: must
+    rule: User actions that mutate data, navigate, or purchase must be guarded against duplicate rapid execution.
+  - id: lifecycle-aware-flow-collection
+    category: state
+    severity: must
+    rule: UI Flow collection must be lifecycle-aware or otherwise scoped to the visible owner.
+  - id: one-shot-effects-not-durable-state
+    category: state
+    severity: should
+    rule: Navigation, snackbar, and one-time effects should not be modeled as durable replaying screen state.

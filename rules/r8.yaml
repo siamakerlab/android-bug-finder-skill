@@ -1,0 +1,13 @@
+rules:
+  - id: release-minify-verification
+    category: r8
+    severity: must
+    rule: Verify release/minified builds when the bug involves reflection, serialization, generated adapters, or release-only crashes.
+  - id: no-global-minify-disable
+    category: r8
+    severity: never
+    rule: Do not disable minification globally to hide a release-only bug.
+  - id: smallest-keep-rule
+    category: r8
+    severity: should
+    rule: Add the smallest keep rule that matches the reflection or serialization path.
